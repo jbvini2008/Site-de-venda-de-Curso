@@ -37,7 +37,7 @@ Site completo com sistema de login e catálogo de produtos para ensino de baixo 
 
 ## 📞 Contato
 
-Seu nome - seu.email@exemplo.com
+Vinicius Jacob Franciskievicz - vini_jacob@outlook.com
 
 ---
 
