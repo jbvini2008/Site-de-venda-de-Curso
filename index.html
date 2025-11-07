@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Academia do Baixo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="login-container">
+        <div class="logo">
+            <div class="instrument-icons">🎸📚🎵</div>
+            <h1>Academia do Baixo</h1>
+            <p>Sua jornada musical começa aqui</p>
+        </div>
+
+        <form id="loginForm" class="login-form">
+            <div class="form-group">
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" placeholder="seu@email.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Senha:</label>
+                <input type="password" id="password" placeholder="Sua senha" required>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Acessar Minha Conta</button>
+        </form>
+
+        <div id="errorMessage" class="error-message">
+            Credenciais inválidas! Use os dados de demonstração.
+        </div>
+
+        <div class="demo-info">
+            <h4>📋 Dados para Demonstração:</h4>
+            <p><strong>E-mail:</strong> aluno@academiadobaixo.com</p>
+            <p><strong>Senha:</strong> 123456</p>
+        </div>
+
+        <div class="features">
+            <div class="feature">
+                <div class="feature-icon">📖</div>
+                <div class="feature-text">E-books Exclusivos</div>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">🎥</div>
+                <div class="feature-text">Videoaulas</div>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">🎵</div>
+                <div class="feature-text">Playbacks</div>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">📱</div>
+                <div class="feature-text">Acesso Mobile</div>
+            </div>
+        </div>
+
+        <div class="register-link">
+            <a href="#" id="registerLink">Não tem conta? <strong>Comece Agora</strong></a>
+        </div>
+    </div>
+
+    <script src="auth.js"></script>
+</body>
+</html>

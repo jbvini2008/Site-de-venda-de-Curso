@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cursos - Academia do Baixo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <h1>🎸 Academia do Baixo</h1>
+            <p>Transforme sua técnica musical</p>
+        </div>
+        <div class="user-info">
+            <span id="userName">Aluno</span>
+            <button id="logoutBtn" class="btn btn-secondary">Sair</button>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="welcome-banner">
+            <h2>Bem-vindo à sua jornada musical, <span id="displayUserName">Aluno</span>!</h2>
+            <p>Escolha seu próximo curso e evolua no baixo</p>
+        </div>
+
+        <div class="products-grid">
+            <!-- Curso 1 -->
+            <div class="product-card" data-category="curso">
+                <div class="product-badge">🔥 Mais Vendido</div>
+                <div class="product-icon">🎸</div>
+                <h3>Baixo para Iniciantes</h3>
+                <p class="product-description">Do zero à primeira música em 30 dias</p>
+                
+                <div class="product-features">
+                    <div class="feature-item">📖 5 E-books</div>
+                    <div class="feature-item">🎥 40 Videoaulas</div>
+                    <div class="feature-item">🎵 20 Playbacks</div>
+                    <div class="feature-item">📱 Acesso Vitalício</div>
+                </div>
+
+                <div class="price-section">
+                    <div class="old-price">De: R$ 297,00</div>
+                    <div class="current-price">R$ 197,00</div>
+                    <div class="installments">ou 12x R$ 19,70</div>
+                </div>
+
+                <button class="btn btn-success btn-buy" data-product="Baixo para Iniciantes" data-price="197">
+                    Comprar Curso
+                </button>
+            </div>
+
+            <!-- Curso 2 -->
+            <div class="product-card" data-category="curso">
+                <div class="product-badge">⚡ Avançado</div>
+                <div class="product-icon">🎶</div>
+                <h3>Slap e Técnicas Avançadas</h3>
+                <p class="product-description">Domine as técnicas dos grandes baixistas</p>
+                
+                <div class="product-features">
+                    <div class="feature-item">📖 3 E-books Avançados</div>
+                    <div class="feature-item">🎥 35 Videoaulas</div>
+                    <div class="feature-item">🎵 15 Playbacks Complexos</div>
+                    <div class="feature-item">🎤 Aulas de Improvisação</div>
+                </div>
+
+                <div class="price-section">
+                    <div class="old-price">De: R$ 397,00</div>
+                    <div class="current-price">R$ 297,00</div>
+                    <div class="installments">ou 12x R$ 29,70</div>
+                </div>
+
+                <button class="btn btn-success btn-buy" data-product="Slap e Técnicas Avançadas" data-price="297">
+                    Comprar Curso
+                </button>
+            </div>
+
+            <!-- E-book 1 -->
+            <div class="product-card" data-category="ebook">
+                <div class="product-badge">📚 E-book</div>
+                <div class="product-icon">📖</div>
+                <h3>Teoria Musical para Baixistas</h3>
+                <p class="product-description">Domine a teoria de forma prática</p>
+                
+                <div class="product-features">
+                    <div class="feature-item">📖 220 páginas</div>
+                    <div class="feature-item">🎵 50 Exercícios</div>
+                    <div class="feature-item">📱 PDF + EPUB</div>
+                    <div class="feature-item">🎧 Áudios de Exemplo</div>
+                </div>
+
+                <div class="price-section">
+                    <div class="old-price">De: R$ 97,00</div>
+                    <div class="current-price">R$ 47,00</div>
+                    <div class="installments">ou 5x R$ 9,40</div>
+                </div>
+
+                <button class="btn btn-success btn-buy" data-product="Teoria Musical para Baixistas" data-price="47">
+                    Comprar E-book
+                </button>
+            </div>
+
+            <!-- E-book 2 -->
+            <div class="product-card" data-category="ebook">
+                <div class="product-badge">📚 E-book</div>
+                <div class="product-icon">🎵</div>
+                <h3>100 Linhas de Baixo Legendárias</h3>
+                <p class="product-description">Análise e execução dos maiores clássicos</p>
+                
+                <div class="product-features">
+                    <div class="feature-item">📖 180 páginas</div>
+                    <div class="feature-item">🎵 100 Tablatutas</div>
+                    <div class="feature-item">🎧 Playbacks</div>
+                    <div class="feature-item">📱 PDF Interativo</div>
+                </div>
+
+                <div class="price-section">
+                    <div class="old-price">De: R$ 87,00</div>
+                    <div class="current-price">R$ 37,00</div>
+                    <div class="installments">ou 4x R$ 9,25</div>
+                </div>
+
+                <button class="btn btn-success btn-buy" data-product="100 Linhas de Baixo Legendárias" data-price="37">
+                    Comprar E-book
+                </button>
+            </div>
+
+            <!-- Pacote -->
+            <div class="product-card featured" data-category="pacote">
+                <div class="product-badge">💎 Pacote Completo</div>
+                <div class="product-icon">🎁</div>
+                <h3>Trilha do Baixista Completo</h3>
+                <p class="product-description">Todos os cursos + e-books + bônus exclusivos</p>
+                
+                <div class="product-features">
+                    <div class="feature-item">🎓 2 Cursos Completos</div>
+                    <div class="feature-item">📖 4 E-books Premium</div>
+                    <div class="feature-item">🎵 35 Playbacks</div>
+                    <div class="feature-item">🎥 75 Videoaulas</div>
+                    <div class="feature-item">🎧 Bônus: Análise de Solos</div>
+                    <div class="feature-item">👥 Comunidade Exclusiva</div>
+                </div>
+
+                <div class="price-section">
+                    <div class="old-price">De: R$ 878,00</div>
+                    <div class="current-price">R$ 497,00</div>
+                    <div class="installments">ou 12x R$ 49,70</div>
+                    <div class="economy">Economize R$ 381,00</div>
+                </div>
+
+                <button class="btn btn-premium btn-buy" data-product="Trilha do Baixista Completo" data-price="497">
+                    Comprar Pacote
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Compra -->
+    <div id="purchaseModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>🎉 Parabéns pela Escolha!</h2>
+            <div id="modalProductInfo"></div>
+            <div class="modal-actions">
+                <button id="confirmPurchase" class="btn btn-success">Confirmar Compra</button>
+                <button id="cancelPurchase" class="btn btn-secondary">Continuar Navegando</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="auth.js"></script>
+    <script src="courses.js"></script>
+</body>
+</html>
