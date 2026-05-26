@@ -1,12 +1,12 @@
-# 🎸 Academia do Baixo - Cursos Online
+#  Academia do Baixo - Cursos Online
 
 Plataforma simples para venda de cursos e e-books de baixo e música.
 
-## 📌 Sobre o Projeto
+##  Sobre o Projeto
 
 Site completo com sistema de login e catálogo de produtos para ensino de baixo e música.
 
-## 🚀 Como Usar
+##  Como Usar
 
 1. **Baixe os arquivos**
 2. **Abra `index.html` no navegador**
@@ -14,7 +14,7 @@ Site completo com sistema de login e catálogo de produtos para ensino de baixo 
    - E-mail: `aluno@academiadobaixo.com`
    - Senha: `123456`
 
-## 📁 Arquivos
+##  Arquivos
 
 - `index.html` - Página de login
 - `courses.html` - Catálogo de cursos
@@ -22,20 +22,20 @@ Site completo com sistema de login e catálogo de produtos para ensino de baixo 
 - `auth.js` - Sistema de login
 - `courses.js` - Sistema de cursos
 
-## 🛠️ Tecnologias
+##  Tecnologias
 
 - HTML
 - CSS 
 - JavaScript
 
-## 🎯 Funcionalidades
+##  Funcionalidades
 
-- ✅ Sistema de login
-- ✅ Catálogo de cursos
-- ✅ Design responsivo
-- ✅ Processo de compra
+- Sistema de login
+- Catálogo de cursos
+- Design responsivo
+- Processo de compra
 
-## 📞 Contato
+##  Contato
 
 Vinicius Jacob Franciskievicz - vini_jacob@outlook.com
 
